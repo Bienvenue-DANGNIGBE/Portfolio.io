@@ -190,7 +190,65 @@ window.PORTFOLIO_DATA = {
         }
     ],
 
-    certifications: [{
+    certifications: [
+        {
+            id: "51529779",
+            title: "Supervised Learning with scikit-learn",
+            issuer: "DataCamp",
+            credentialId: "#51,529,779",
+            date: "25 Décembre 2026",
+            duration: "4 hrs",
+            domain: "Python",
+            pdf: "assets/certs/certificate_13.pdf",
+            thumb: "assets/certs/cert_13.png"
+        },
+         {
+            id: "51532433",
+            title: "Unsupervised Learning in Python",
+            issuer: "DataCamp",
+            credentialId: "#51,532,433",
+            date: "26 Décembre 2026",
+            duration: "4 hrs",
+            domain: "Python",
+            pdf: "assets/certs/certificate_17.pdf",
+            thumb: "assets/certs/cert_17.png"
+        },
+        {
+            id: "51542555",
+            title: "Sampling in Python",
+            issuer: "DataCamp",
+            credentialId: "#51,542,555",
+            date: "27 Décembre 2026",
+            duration: "4 hrs",
+            domain: "Python",
+            pdf: "assets/certs/certificate_16.pdf",
+            thumb: "assets/certs/cert_16.png"
+        },
+         {
+            id: "51538513",
+            title: "Working with Dates and Times in Python",
+            issuer: "DataCamp",
+            credentialId: "#51,538,513",
+            date: "26 Décembre 2026",
+            duration: "4 hrs",
+            domain: "Python",
+            pdf: "assets/certs/certificate_15.pdf",
+            thumb: "assets/certs/cert_15.png"
+        },
+
+        {
+            id: "51546008",
+            title: "Hypothesis Testing in Python",
+            issuer: "DataCamp",
+            credentialId: "#51,546,008",
+            date: "28 Décembre 2026",
+            duration: "4 hrs",
+            domain: "Python",
+            pdf: "assets/certs/certificate_14.pdf",
+            thumb: "assets/certs/cert_14.png"
+        },
+        
+        {
             id: "46940297",
             title: "Introduction to Python",
             issuer: "DataCamp",
@@ -321,19 +379,9 @@ window.PORTFOLIO_DATA = {
             domain: "Python",
             pdf: "assets/certs/certificate_12.pdf",
             thumb: "assets/certs/cert_12.png"
-        },
-
-        {
-            id: "51529779",
-            title: "Supervised Learning with scikit-learn",
-            issuer: "DataCamp",
-            credentialId: "#51,529,779",
-            date: "25 Décembre 2026",
-            duration: "4 hrs",
-            domain: "Python",
-            pdf: "assets/certs/certificate_13.pdf",
-            thumb: "assets/certs/cert_13.png"
         }
+
+       
     ],
 
     certificationCategories: [
