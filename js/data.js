@@ -192,6 +192,17 @@ window.PORTFOLIO_DATA = {
 
     certifications: [
         {
+            id: "1022254",
+            title: "Data Scientist associé en Python",
+            issuer: "DataCamp",
+            credentialId: "#1,022,254",
+            date: "29 Décembre 2026",
+            duration: "90 hrs",
+            domain: "Python",
+            pdf: "assets/certs/certificate_18.pdf",
+            thumb: "assets/certs/cert_18.png"
+        },
+        {
             id: "51529779",
             title: "Supervised Learning with scikit-learn",
             issuer: "DataCamp",
@@ -212,6 +223,28 @@ window.PORTFOLIO_DATA = {
             domain: "Python",
             pdf: "assets/certs/certificate_17.pdf",
             thumb: "assets/certs/cert_17.png"
+        },
+        {
+            id: "51560569",
+            title: "Machine Learning with Tree-Based Models in Python",
+            issuer: "DataCamp",
+            credentialId: "#51,560,569",
+            date: "29 Décembre 2026",
+            duration: "5 hrs",
+            domain: "Python",
+            pdf: "assets/certs/certificate_20.pdf",
+            thumb: "assets/certs/cert_20.png"
+        },
+        {
+            id: "51559137",
+            title: "Experimental Design in Python",
+            issuer: "DataCamp",
+            credentialId: "#51,559,137",
+            date: "29 Décembre 2026",
+            duration: "4 hrs",
+            domain: "Python",
+            pdf: "assets/certs/certificate_19.pdf",
+            thumb: "assets/certs/cert_19.png"
         },
         {
             id: "51542555",
