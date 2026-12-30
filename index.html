@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio:dangnigbe</title>
+    <meta name="description" content="Portfolio de DANGNIGBE TRONLAWE BIENVENUE, élève ingénieur statisticien-économiste à l'ENSAI (Rennes) spécialisé en Data Science, Machine Learning et modélisation statistique." />
+    <meta property="og:title" content="DANGNIGBE TRONLAWE BIENVENUE - Data Science &amp; Statistique" />
+    <meta property="og:description" content="Transformer les données en connaissances, les connaissances en décisions et les modèles en solutions concrètes." />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="bootstrap-icons-1.8.3/bootstrap-icons.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+    <!-- Arrière-plan topographique discret (identique à index.html) -->
+    <div class="topo-bg" aria-hidden="true">
+        <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M-100 180C180 120 320 340 600 280C880 220 1050 60 1540 160" stroke="#00bd95" stroke-width="1" opacity="0.16" />
+      <path d="M-100 260C220 200 370 420 660 350C950 280 1120 120 1540 240" stroke="#00bd95" stroke-width="1" opacity="0.12" />
+      <path d="M-100 340C260 290 420 500 720 420C1020 340 1180 180 1540 320" stroke="#00bd95" stroke-width="1" opacity="0.09" />
+      <path d="M-100 580C180 500 360 720 680 620C1000 520 1160 400 1540 540" stroke="#00bd95" stroke-width="1" opacity="0.12" />
+      <path d="M-100 660C220 590 410 800 740 700C1070 600 1220 480 1540 630" stroke="#00bd95" stroke-width="1" opacity="0.09" />
+      <path d="M-100 750C260 690 460 880 800 780C1140 680 1280 570 1540 720" stroke="#00bd95" stroke-width="1" opacity="0.07" />
+    </svg>
+    </div>
+
+    <!-- Navigation -->
+    <header class="site-header" id="site-header">
+        <div class="container nav-container nav-inner">
+            <a href="#accueil" class="brand">
+                <span class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M12 2L22 20H16.5L12 11.5L7.5 20H2L12 2Z" fill="#00bd95"/>
+          </svg>
+        </span>
+                <span class="brand-text">Portfolio</span>
+            </a>
+
+
+
+            <nav aria-label="Navigation principale">
+                <ul class="nav-menu nav-links" id="nav-links">
+                    <li><a href="#about" class="nav-link active">À propos</a></li>
+                    <li><a href="#skills" class="nav-link">Compétences</a></li>
+                    <li><a href="#projects" class="nav-link">Projets</a></li>
+                    <li><a href="#education" class="nav-link">Formation</a></li>
+                    <li><a href="#experience" class="nav-link">Expériences</a></li>
+                    <li><a href="#certifications" class="nav-link">Certifications</a></li>
+                    <li><a href="#blog" class="nav-link">Blog</a></li>
+                    <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <!-- <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Changer de thème">☀️</button> -->
+                <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- A. HERO -->
+        <section class="hero" id="accueil">
+            <canvas id="heroCanvas" aria-hidden="true"></canvas>
+            <button type="button" class="anim-toggle" id="animToggle" aria-pressed="false" aria-label="Basculer l'animation"></button>
+            <div class="container hero-grid">
+                <div class="hero-content reveal">
+                    <!-- <span class="eyebrow">ENSAI · Rennes · Data Science &amp; Modélisation</span> -->
+                    <h1 class="hero-name">DANGNIGBE <span> Tronlawè</span> <span>Bienvenue</span></h1>
+                    <h2 class="hero-role">Data Science, Machine Learning &amp; Modélisation Statistique</h2>
+                    <!-- <h2 class="hero-role">Élève ingénieur statisticien économiste</h2> -->
+                    <blockquote class="hero-quote">
+                        Élève en deuxième année du cycle Ingénieur Statisticien Économiste (ISE) à l'ENSAI. Je conçois des modèles statistiques rigoureux, des pipelines de données fiables et des solutions d'intelligence artificielle fondées sur une maîtrise approfondie des mathématiques
+                        et de l'algorithmique. </blockquote>
+                    <!-- <p class="hero-desc hero-summary">
+                        Futur Data Scientist, spécialisé en analyse de données, apprentissage automatique, modélisation statistique et intelligence artificielle.
+                    </p> -->
+                    <div class="hero-actions hero-cta">
+                        <a href="#projects" class="btn btn-primary">Découvrir mes projets</a>
+                        <a href="assets/docs/CV_BIENVENUE_DANGNIGBE.pdf" download class="btn btn-outline btn-secondary">Télécharger mon CV</a>
+                    </div>
+                    <div class="hero-socials">
+                        <span class="socials-label">Retrouvez-moi sur</span>
+                        <div class="socials-links">
+                            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="hex-icon" aria-label="LinkedIn">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                </svg>
+                            </a>
+                            <a href="#" target="_blank" rel="noopener noreferrer" class="hex-icon" aria-label="GitHub">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/>
+                </svg>
+                            </a>
+                            <a href="mailto:bdangnigbe@gmail.com" class="hex-icon" aria-label="Email">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="hero-meta hero-socials">
+                        <span><i class="bi bi-geo-alt"></i> Rennes, France</span>
+                    </div>
+                </div>
+
+                <div class="hero-visual reveal">
+                    <div class="hex-frame-wrapper">
+                        <div class="hex-frame-glow" aria-hidden="true"></div>
+                        <div class="hex-frame">
+                            <img src="assets/images/portrait_1.png" alt="Portrait professionnel de DANGNIGBE TRONLAWE BIENVENUE" class="hero-portrait" onerror="this.style.display='none'; document.getElementById('portraitFallback').style.display='flex';" />
+                            <div id="portraitFallback" class="portrait-fallback">
+                                <span>ISE • ENSAI</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- B. ABOUT -->
+        <section class="section section-alt" id="about">
+            <div class="container about-grid">
+                <div class="about-text about-prose reveal">
+                    <p class="section-kicker">À <span>propos</span></p>
+                    <h2 class="section-title">Parcours et ambition</h2>
+                    <p>
+                        Élève ingénieur statisticien-économiste à l'ENSAI (Rennes), je m'intéresse particulièrement à la Data Science, à l'apprentissage automatique et à la modélisation statistique.
+                    </p>
+                    <p>
+                        Passionné par l'exploitation et la valorisation des données, je cherche à mobiliser les méthodes statistiques et les outils informatiques pour extraire des connaissances pertinentes et répondre à des problématiques concrètes.
+                    </p>
+                    <p>
+                        Mon ambition est de concevoir des modèles prédictifs, de développer des solutions fondées sur les données et de transformer des informations complexes en outils d'aide à la décision fiables, interprétables et opérationnels.
+                    </p>
+                    <p>
+                        Je souhaite contribuer à des projets innovants à forte valeur ajoutée, en mettant les données et l'intelligence artificielle au service de la performance des organisations et de la compréhension des enjeux économiques et sociaux.
+                    </p>
+                    <div class="interests-wrap" aria-label="Centres d'intérêt professionnels">
+                        <span class="tag">Data Science</span>
+                        <span class="tag">Machine Learning &amp; Deep Learning</span>
+                        <span class="tag">Intelligence artificielle</span>
+                        <span class="tag">Économétrie</span>
+                        <span class="tag">Modélisation prédictive</span>
+                        <span class="tag">Data Engineering</span>
+                        <span class="tag">Business Intelligence</span>
+                    </div>
+                </div>
+
+                <div class="card reveal">
+                    <h3 style="margin-bottom:14px;">Synthèse du parcours académique</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-date timeline-period">Actuel (2026-2027)</div>
+                            <div class="timeline-role">ENSAI-Rennes (Double diplôme)</div>
+                            <div class="timeline-org">Formation d'ingénieur statisticien-économiste</div>
+                            <div class="timeline-org">Année 2</div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-date timeline-period">2024-2026</div>
+                            <div class="timeline-role">ENEAM-Bénin</div>
+                            <div class="timeline-org">Formation d'ingénieur statisticien-économiste</div>
+                            <div class="timeline-org">Année 1 et 2</div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-date timeline-period">2021-2024</div>
+                            <div class="timeline-role">Licence professionnelle</div>
+                            <div class="timeline-org">Statistique appliquée</div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-date timeline-period">Fondamentaux (2019-2021)</div>
+                            <div class="timeline-role">Baccalauréat</div>
+                            <div class="timeline-org">Série C &amp; D</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- C. SKILLS -->
+        <section class="section" id="skills">
+            <div class="container">
+                <div class="section-header reveal">
+                    <p class="section-kicker">Compétences <span>techniques</span></p>
+                    <h2 class="section-title">Stack statistique, algorithmique et décisionnelle</h2>
+                </div>
+                <div class="skills-grid" id="skills-grid"></div>
+            </div>
+        </section>
+
+        <!-- D. PROJECTS -->
+        <section class="section section-alt" id="projects">
+            <div class="container">
+                <div class="section-header reveal">
+                    <p class="section-kicker"><span>Projets</span></p>
+                    <h2 class="section-title">Réalisations</h2>
+                </div>
+
+                <div class="algo">
+                    <h3>Programmation algorithmique</h3>
+                    <p>Études de machine learning : des algorithmes d’optimisation programmés en Python, testés et interprétés.</p>
+                    <article>
+                        <figure><img src="projets/img6.jpg" alt="Figure du projet : Descente de gradient avec moment" loading="lazy"></figure>
+                        <div>
+                            <h4>Descente de gradient avec moment</h4>
+                            <p>Comparer GD, SGD et mini-batch avec moment en régression linéaire.</p>
+                            <p class="res">Le classement des méthodes reste le même pour toutes les tailles d’échantillon testées.</p>
+                            <p><small>NumPy, SciPy, Matplotlib</small></p>
+                            <div class="links">
+                                <a class="btn btn-primary btn-sm" href="projets/projet_1.html" target="_blank">Lire l’étude</a>
+                                <a class="btn btn-outline btn-secondary btn-sm" href="projets/projet_1.ipynb" download>Télécharger le notebook</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article>
+                        <figure><img src="projets/img2.jpg" alt="Figure du projet : Mélange gaussien : gradient projeté et EM" loading="lazy"></figure>
+                        <div>
+                            <h4>Mélange gaussien : gradient projeté et EM</h4>
+                            <p>Estimer un modèle de mélange sous contraintes (simplexe, covariances définies positives).</p>
+                            <p class="res">EM est précis et rapide ; le gradient projeté est approché, lent et sensible au pas.</p>
+                            <p><small>Optimisation sous contraintes, EM</small></p>
+                            <div class="links">
+                                <a class="btn btn-primary btn-sm" href="projets/projet_2.html" target="_blank">Lire l’étude</a>
+                                <a class="btn btn-outline btn-secondary btn-sm" href="projets/projet_2.ipynb" download>Télécharger le notebook</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article>
+                        <figure><img src="projets/img6.jpg" alt="Figure du projet : Régressions pénalisées" loading="lazy"></figure>
+                        <div>
+                            <h4>Régressions pénalisées</h4>
+                            <p>Ridge, Lasso, Elastic-Net et Lasso adaptatif, avec des expériences reproductibles.</p>
+                            <p class="res">Sur données colinéaires et parcimonieuses, la pénalisation ℓ1 surpasse nettement Ridge.</p>
+                            <p><small>Gradient proximal, validation répétée</small></p>
+                            <div class="links">
+                                <a class="btn btn-primary btn-sm" href="projets/projet_3.html" target="_blank">Lire l’étude</a>
+                                <a class="btn btn-outline btn-secondary btn-sm" href="projets/projet_3.ipynb" download>Télécharger le notebook</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article>
+                        <figure><img src="projets/img1.jpg" alt="Figure du projet : Régression Ridge et optimisation" loading="lazy"></figure>
+                        <div>
+                            <h4>Régression Ridge et optimisation</h4>
+                            <p>Étudier la solution analytique et les algorithmes itératifs sur trois jeux de données.</p>
+                            <p class="res">En cas de colinéarité, Ridge stabilise les coefficients et FISTA est recommandé.</p>
+                            <p><small>GD, SGD, FISTA</small></p>
+                            <div class="links">
+                                <a class="btn btn-primary btn-sm" href="projets/projet_4.html" target="_blank">Lire l’étude</a>
+                                <a class="btn btn-outline btn-secondary btn-sm" href="projets/projet_4.ipynb" download>Télécharger le notebook</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article>
+                        <figure><img src="projets/img3.jpg" alt="Figure du projet : Optimisation et Régularisation" loading="lazy"></figure>
+                        <div>
+                            <h4>Optimisation et Régularisation</h4>
+                            <p>Étudier la solution analytique et les algorithmes itératifs sur trois jeux de données.</p>
+                            <p class="res">En cas de colinéarité, Ridge stabilise les coefficients et FISTA est recommandé.</p>
+                            <p><small>GD, SGD, FISTA</small></p>
+                            <div class="links">
+                                <a class="btn btn-primary btn-sm" href="projets/projet_4.html" target="_blank">Lire l’étude</a>
+                                <a class="btn btn-outline btn-secondary btn-sm" href="projets/projet_4.ipynb" download>Télécharger le notebook</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="projects-toolbar filter-bar">
+                    <div class="filter-group" id="project-filters" role="group" aria-label="Filtrer les projets">
+                        <button type="button" class="filter-btn active" data-filter="all">Tous</button>
+                        <button type="button" class="filter-btn" data-filter="ml">Machine Learning &amp; IA</button>
+                        <button type="button" class="filter-btn" data-filter="stats">Statistique</button>
+                        <button type="button" class="filter-btn" data-filter="viz">Data Viz &amp; BI</button>
+                    </div>
+                </div>
+
+                <div class="projects-grid" id="projects-grid"></div>
+            </div>
+        </section>
+
+        <!-- E. EDUCATION -->
+        <section class="section" id="education">
+            <div class="container">
+                <div class="section-header reveal">
+                    <p class="section-kicker"><span>Formation</span></p>
+                    <h2 class="section-title">Parcours académique</h2>
+                </div>
+                <div class="timeline" id="education-timeline"></div>
+            </div>
+        </section>
+
+        <!-- F. EXPERIENCE -->
+        <section class="section section-alt" id="experience">
+            <div class="container">
+                <div class="section-header reveal">
+                    <p class="section-kicker"><span>Expériences</span></p>
+                    <h2 class="section-title">Recherche et projets appliqués</h2>
+                </div>
+                <div class="timeline" id="experience-timeline"></div>
+            </div>
+        </section>
+
+        <!-- G. CERTIFICATIONS -->
+        <section class="section" id="certifications">
+            <div class="container">
+                <div class="section-header reveal">
+                    <p class="section-kicker">Certifications &amp; <span>formations complémentaires</span></p>
+                    <h2 class="section-title">Certifications Python vérifiées : DataCamp (2026)</h2>
+                    <p class="section-subtitle">
+                        Attestations officielles obtenues entre mars et décembre 2026 (Python, pandas, statistiques, Matplotlib, Seaborn et EDA).
+                    </p>
+                </div>
+                <div class="certs-summary reveal" aria-label="Domaines couverts">
+                    <span class="tag">Python (20 certificats)</span>
+                    <span class="tag">Data Science</span>
+                    <span class="tag">Machine Learning</span>
+                    <span class="tag">Deep Learning</span>
+                    <span class="tag">SQL</span>
+                    <span class="tag">Cloud Computing</span>
+                    <span class="tag">Intelligence artificielle</span>
+                </div>
+                <div class="certs-grid" id="certs-grid"></div>
+                <div class="more-row"><button type="button" class="btn btn-outline" id="certsMore" aria-expanded="false"></button></div>
+
+            </div>
+        </section>
+
+        <!-- H. BLOG -->
+        <section class="section section-alt" id="blog">
+            <div class="container">
+                <div class="section-header reveal">
+                    <p class="section-kicker"><span>Blog</span></p>
+                    <h2 class="section-title">Articles, analyses et réflexions</h2>
+                </div>
+                <div class="blog-categories" id="blog-categories"></div>
+                <div class="two-col-grid" id="blog-grid"></div>
+            </div>
+        </section>
+
+        <!-- I. CONTACT -->
+        <section class="section" id="contact">
+            <div class="container">
+                <div class="section-header reveal">
+                    <p class="section-kicker"><span>Contact</span></p>
+                    <h2 class="section-title">Let's Connect</h2>
+                    <p class="section-subtitle">
+                        Vous avez un projet en Data Science, Machine Learning ou analyse de données ? Je serais ravi d'échanger avec vous et d'explorer les possibilités de collaboration.
+                    </p>
+                </div>
+
+                <form class="card contact-form contact-wide-card reveal" id="contact-form" data-endpoint="" novalidate>
+                    <div class="contact-form-grid">
+                        <div class="form-group form-row" style="margin-bottom:0;">
+                            <label for="contact-name">Nom</label>
+                            <input type="text" id="contact-name" name="name" placeholder="Votre nom complet" required />
+                        </div>
+                        <div class="form-group form-row" style="margin-bottom:0;">
+                            <label for="contact-email">Adresse e-mail</label>
+                            <input type="email" id="contact-email" name="email" placeholder="nom@exemple.fr" required />
+                        </div>
+                        <div class="form-group form-row contact-form-full" style="margin-bottom:0;">
+                            <label for="contact-subject">Objet du message</label>
+                            <input type="text" id="contact-subject" name="subject" placeholder="Stage Data Science / Collaboration" required />
+                        </div>
+                        <div class="form-group form-row contact-form-full" style="margin-bottom:0;">
+                            <label for="contact-message">Message</label>
+                            <textarea id="contact-message" name="message" placeholder="Décrivez votre besoin ou opportunité..." required></textarea>
+                        </div>
+                        <div class="contact-submit-row">
+                            <button type="submit" class="btn btn-primary">Envoyer le message</button>
+                            <span style="font-size:0.84rem; color:var(--text-secondary);">Réponse directe · Rennes, France</span>
+                        </div>
+                    </div>
+                    <div class="form-feedback form-status" id="form-status" role="status" aria-live="polite"></div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a href="#accueil" class="brand">
+                        <span class="brand-mark" aria-hidden="true">DTB</span>
+                        <span class="brand-text">
+              <span class="brand-name">DANGNIGBE T. Bienvenue</span>
+                        <span class="brand-sub">ISE · ENSAI Rennes</span>
+                        </span>
+                    </a>
+                    <p class="footer-brand-desc">
+                        Élève ingénieur statisticien-économiste orienté Data Science, Machine Learning, modélisation statistique et aide à la décision.
+                    </p>
+                </div>
+
+                <div>
+                    <div class="footer-heading">Coordonnées &amp; réseaux</div>
+                    <ul class="footer-contact-list">
+                        <li><a href="mailto:bdangnigbe@gmail.com"><i class="bi bi-envelope"></i> bdangnigbe@gmail.com</a></li>
+                        <li><a href="https://www.linkedin.com/in/bienvenue-dangnigbe/" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin"></i> LinkedIn</a></li>
+                        <li><a href="#" target="_blank" rel="noopener noreferrer"><i class="bi bi-git"></i> GitHub</a></li>
+                        <li><span><i class="bi bi-geo"></i> Rennes, France</span></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <div class="footer-heading">Navigation rapide</div>
+                    <ul class="footer-nav-list">
+                        <li><a href="#about">À propos</a></li>
+                        <li><a href="#skills">Compétences</a></li>
+                        <li><a href="#projects">Projets</a></li>
+                        <li><a href="#certifications">Certifications (9)</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-content footer-bottom">
+                <p>© <span id="currentYear">2027</span> DANGNIGBE TRONLAWE BIENVENUE | Portfolio Data Science &amp; Statistique.</p>
+                <a href="#accueil" class="back-to-top">Haut de page ↑</a>
+            </div>
+        </div>
+    </footer>
+
+    <button type="button" class="back-to-top" id="back-to-top" aria-label="Retour en haut">↑</button>
+
+    <!-- Modal Projet -->
+    <div class="modal" id="project-modal" aria-hidden="true" role="dialog" aria-labelledby="modal-title">
+        <div class="modal-dialog">
+            <div class="modal-header">
+                <h3 id="modal-title"></h3>
+                <button type="button" class="modal-close" id="modal-close" aria-label="Fermer la fenêtre">×</button>
+            </div>
+            <div id="modal-body"></div>
+            <div class="project-actions" style="margin-top:20px;">
+                <a id="modal-github" class="btn btn-primary btn-sm" href="#" target="_blank" rel="noopener noreferrer">Ouvrir le dépôt GitHub</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Certificat -->
+    <div class="modal" id="cert-modal" aria-hidden="true" role="dialog" aria-labelledby="cert-modal-title">
+        <div class="modal-dialog">
+            <div class="modal-header">
+                <h3 id="cert-modal-title"></h3>
+                <button type="button" class="modal-close" id="cert-modal-close" aria-label="Fermer l'aperçu">×</button>
+            </div>
+            <div class="cert-thumb-wrap" style="margin-bottom:14px;">
+                <img id="cert-modal-img" src="" alt="Aperçu certificat" />
+            </div>
+            <p id="cert-modal-meta" style="color:var(--text-secondary); font-size:0.9rem;"></p>
+            <div class="project-actions" style="margin-top:18px;">
+                <a id="cert-modal-pdf" class="btn btn-primary btn-sm" href="#" target="_blank" rel="noopener noreferrer">Télécharger / Ouvrir le PDF</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
