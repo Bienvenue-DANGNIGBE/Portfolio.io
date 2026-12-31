@@ -112,7 +112,7 @@ window.PORTFOLIO_DATA = {
             // results: "Métriques à renseigner selon vos expérimentations réelles (aucun chiffre fictif).",
             github: "#",
             image: "assets/media/detection.jpg",
-            details: "Complétez cette fiche avec la résolution d'entrée, le jeu de données utilisé, les hyperparamètres clés et les limites observées."
+            details: "Fiche avec la résolution d'entrée, le jeu de données utilisé, les hyperparamètres clés et les limites observées."
         },
         {
             id: "estimation-monte-carlo",
@@ -125,7 +125,7 @@ window.PORTFOLIO_DATA = {
             stack: ["R", "RStudio", "LaTeX", "Monte-Carlo"],
             // results: "Résultats de simulation à renseigner après exécution des scripts.",
             github: "#",
-            details: "Ajoutez ici les hypothèses du modèle, le nombre de réplications Monte-Carlo et les graphiques de convergence."
+            details: "Hypothèses du modèle, le nombre de réplications Monte-Carlo et les graphiques de convergence."
         },
         {
             id: "modelisation-predictive",
@@ -138,7 +138,7 @@ window.PORTFOLIO_DATA = {
             stack: ["Python", "R", "SQL", "Statsmodels"],
             // results: "Indicateurs de performance à compléter selon le jeu de données.",
             github: "#",
-            details: "Précisez la métrique métier retenue, le traitement des valeurs manquantes et l'analyse de sensibilité."
+            details: "Métrique métier retenue, le traitement des valeurs manquantes et l'analyse de sensibilité."
         },
         {
             id: "dataviz-dashboards",
@@ -152,7 +152,7 @@ window.PORTFOLIO_DATA = {
             // results: "Impact opérationnel et retours utilisateurs à renseigner.",
             github: "#",
             poster: "assets/media/dashboard-poster.jpg",
-            details: "Indiquez la fréquence de rafraîchissement, les règles de gouvernance et les captures d'écran."
+            details: "Fréquence de rafraîchissement, les règles de gouvernance et les captures d'écran."
         }
     ],
 
@@ -190,7 +190,19 @@ window.PORTFOLIO_DATA = {
         }
     ],
 
-    certifications: [{
+    certifications: [
+        {
+            id: "DSA0014460242554",
+            title: "Data Scientist associé en Python",
+            issuer: "DataCamp",
+            credentialId: "#",
+            date: "31 Décembre 2026",
+            duration: "90 hrs",
+            domain: "Python",
+            pdf: "https://www.datacamp.com/certificate/DSA0014460242554",
+            thumb: "assets/certs/certificate.png"
+        },
+        {
             id: "1022254",
             title: "Data Scientist associé en Python",
             issuer: "DataCamp",
